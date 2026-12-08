@@ -1,0 +1,401 @@
+[
+  {
+    "_id": "prod_001",
+    "producto": "COSRX Low pH Good Morning Gel Cleanser",
+    "presupuesto": "Económico ($)",
+    "tipo_piel": [
+      "Grasa",
+      "Mixta"
+    ],
+    "problema": "Poros",
+    "descripcion": "Limpiador suave con BHA natural y aceite de árbol de té para equilibrar el sebo sin deshidratar.",
+    "frecuencia": "Diario (Mañana y Noche)",
+    "certificacion": "Cruelty-Free & Dermatológicamente Probado"
+  },
+  {
+    "_id": "prod_002",
+    "producto": "Beauty of Joseon Relief Sun: Rice + Probiotics SPF50+",
+    "presupuesto": "Económico ($)",
+    "tipo_piel": [
+      "Grasa",
+      "Mixta",
+      "Seca"
+    ],
+    "problema": "Enrojecimiento",
+    "descripcion": "Protector solar químico ligero rico en extractos fermentados de arroz para calmar la piel.",
+    "frecuencia": "Diario (Mañana)",
+    "certificacion": "Cruelty-Free & Dermatológicamente Probado"
+  },
+  {
+    "_id": "prod_003",
+    "producto": "SKIN1004 Madagascar Centella Ampoule",
+    "presupuesto": "Económico ($)",
+    "tipo_piel": [
+      "Grasa",
+      "Mixta",
+      "Seca"
+    ],
+    "problema": "Enrojecimiento",
+    "descripcion": "100% Extracto de Centella Asiática pura para calmar la irritación y reparar la barrera cutánea.",
+    "frecuencia": "Diario (Mañana y Noche)",
+    "certificacion": "Cruelty-Free & Vegan"
+  },
+  {
+    "_id": "prod_004",
+    "producto": "Isntree Hyaluronic Acid Aqua Gel Cream",
+    "presupuesto": "Económico ($)",
+    "tipo_piel": [
+      "Grasa",
+      "Mixta"
+    ],
+    "problema": "Poros",
+    "descripcion": "Gel hidratante con 5 tipos de ácido hialurónico de rápida absorción sin dejar acabado graso.",
+    "frecuencia": "Diario (Mañana y Noche)",
+    "certificacion": "Cruelty-Free & Hypoallergenic"
+  },
+  {
+    "_id": "prod_005",
+    "producto": "Pyunkang Yul Essence Toner",
+    "presupuesto": "Económico ($)",
+    "tipo_piel": [
+      "Seca",
+      "Mixta"
+    ],
+    "problema": "Arrugas",
+    "descripcion": "Tónico denso a base de raíz de astrágalo con alta concentración de antioxidantes.",
+    "frecuencia": "Diario (Mañana y Noche)",
+    "certificacion": "Cruelty-Free & Zero Irritation Certified"
+  },
+  {
+    "_id": "prod_006",
+    "producto": "Haruharu Wonder Black Rice Hyaluronic Toner Unscented",
+    "presupuesto": "Económico ($)",
+    "tipo_piel": [
+      "Seca",
+      "Mixta"
+    ],
+    "problema": "Arrugas",
+    "descripcion": "Fórmula antienvejecimiento con arroz negro fermentado y ácido hialurónico libre de fragancias.",
+    "frecuencia": "Diario (Mañana y Noche)",
+    "certificacion": "Cruelty-Free & Vegan"
+  },
+  {
+    "_id": "prod_007",
+    "producto": "Purito Centella Unscented Serum",
+    "presupuesto": "Económico ($)",
+    "tipo_piel": [
+      "Grasa",
+      "Mixta",
+      "Seca"
+    ],
+    "problema": "Enrojecimiento",
+    "descripcion": "Sérum con 49% de Centella, Niacinamida y Péptidos para barreras cutáneas comprometidas.",
+    "frecuencia": "Diario (Mañana y Noche)",
+    "certificacion": "Cruelty-Free & Dermatologically Tested"
+  },
+  {
+    "_id": "prod_008",
+    "producto": "COSRX Oil-Free Ultra-Moisturizing Lotion",
+    "presupuesto": "Económico ($)",
+    "tipo_piel": [
+      "Grasa",
+      "Mixta"
+    ],
+    "problema": "Poros",
+    "descripcion": "Loción fluida con 70% de savia de abedul para calmar la piel con congestión o brotes.",
+    "frecuencia": "Diario (Mañana y Noche)",
+    "certificacion": "Cruelty-Free & Dermatologically Tested"
+  },
+  {
+    "_id": "prod_009",
+    "producto": "BENTON Aloe BHA Skin Toner",
+    "presupuesto": "Económico ($)",
+    "tipo_piel": [
+      "Grasa",
+      "Mixta"
+    ],
+    "problema": "Poros",
+    "descripcion": "Tónico con Aloe Vera y Ácido Salicílico al 0.5% para exfoliación química suave diaria.",
+    "frecuencia": "3-4 veces por semana (Noche)",
+    "certificacion": "Cruelty-Free Certified"
+  },
+  {
+    "_id": "prod_010",
+    "producto": "Torriden DIVE-IN Low Molecular Hyaluronic Acid Soothing Gel",
+    "presupuesto": "Económico ($)",
+    "tipo_piel": [
+      "Grasa",
+      "Mixta"
+    ],
+    "problema": "Enrojecimiento",
+    "descripcion": "Gel refrescante con complejo hialurónico molecular y alantoína para calmar el ardor.",
+    "frecuencia": "Diario (Mañana y Noche)",
+    "certificacion": "Cruelty-Free & Vegan"
+  },
+  {
+    "_id": "prod_011",
+    "producto": "Dear, Klairs Freshly Juiced Vitamin Drop",
+    "presupuesto": "Gama Media ($$)",
+    "tipo_piel": [
+      "Grasa",
+      "Mixta",
+      "Seca"
+    ],
+    "problema": "Arrugas",
+    "descripcion": "Sérum iluminador con Vitamina C pura (5%) que estimula la síntesis de colágeno.",
+    "frecuencia": "Diario (Mañana con fotoprotección)",
+    "certificacion": "Cruelty-Free & Hypoallergenic"
+  },
+  {
+    "_id": "prod_012",
+    "producto": "Round Lab Birch Juice Moisturizing Cream",
+    "presupuesto": "Gama Media ($$)",
+    "tipo_piel": [
+      "Seca",
+      "Mixta"
+    ],
+    "problema": "Enrojecimiento",
+    "descripcion": "Crema rica en linfa de abedul y ácido hialurónico para hidratación prolongada de la barrera cutánea.",
+    "frecuencia": "Diario (Mañana y Noche)",
+    "certificacion": "Cruelty-Free & Dermatologically Tested"
+  },
+  {
+    "_id": "prod_013",
+    "producto": "COSRX Advanced Snail 96 Mucin Power Essence",
+    "presupuesto": "Gama Media ($$)",
+    "tipo_piel": [
+      "Grasa",
+      "Mixta",
+      "Seca"
+    ],
+    "problema": "Arrugas",
+    "descripcion": "Esencia regeneradora con 96% de mucina de caracol para reparar textura y densidad.",
+    "frecuencia": "Diario (Mañana y Noche)",
+    "certificacion": "Cruelty-Free (Zero Harm) & Derm Tested"
+  },
+  {
+    "_id": "prod_014",
+    "producto": "Beauty of Joseon Revive Serum: Ginseng + Snail Mucin",
+    "presupuesto": "Gama Media ($$)",
+    "tipo_piel": [
+      "Seca",
+      "Mixta"
+    ],
+    "problema": "Arrugas",
+    "descripcion": "Sérum antiedad formulado con agua de raíz de Ginseng al 63% para mejorar la elasticidad.",
+    "frecuencia": "Diario (Mañana y Noche)",
+    "certificacion": "Cruelty-Free & Dermatológicamente Probado"
+  },
+  {
+    "_id": "prod_015",
+    "producto": "Dr. Ceuracle Vegan Kombucha Tea Essence",
+    "presupuesto": "Gama Media ($$)",
+    "tipo_piel": [
+      "Seca",
+      "Mixta"
+    ],
+    "problema": "Enrojecimiento",
+    "descripcion": "Esencia bifásica desintoxicante cargada de probióticos de Té Kombucha.",
+    "frecuencia": "Diario (Mañana y Noche)",
+    "certificacion": "Cruelty-Free & Certified Vegan"
+  },
+  {
+    "_id": "prod_016",
+    "producto": "I'm From Honey Mask",
+    "presupuesto": "Gama Media ($$)",
+    "tipo_piel": [
+      "Seca",
+      "Mixta"
+    ],
+    "problema": "Arrugas",
+    "descripcion": "Mascarilla intensiva con 38.7% de miel natural de Jirisan para nutrir pieles deshidratadas.",
+    "frecuencia": "2 veces por semana",
+    "certificacion": "Cruelty-Free & Dermatologically Tested"
+  },
+  {
+    "_id": "prod_017",
+    "producto": "Anua Heartleaf 77% Soothing Toner",
+    "presupuesto": "Gama Media ($$)",
+    "tipo_piel": [
+      "Grasa",
+      "Mixta"
+    ],
+    "problema": "Poros",
+    "descripcion": "Tónico con 77% de extracto de Houttuynia Cordata para regular la producción sebácea.",
+    "frecuencia": "Diario (Mañana y Noche)",
+    "certificacion": "Cruelty-Free & Hypoallergenic"
+  },
+  {
+    "_id": "prod_018",
+    "producto": "Dear, Klairs Supple Preparation Unscented Toner",
+    "presupuesto": "Gama Media ($$)",
+    "tipo_piel": [
+      "Seca",
+      "Mixta",
+      "Grasa"
+    ],
+    "problema": "Enrojecimiento",
+    "descripcion": "Tónico hidratante sin aceites esenciales que calma al instante pieles reactivas.",
+    "frecuencia": "Diario (Mañana y Noche)",
+    "certificacion": "Cruelty-Free & Vegan"
+  },
+  {
+    "_id": "prod_019",
+    "producto": "SKIN1004 Centella Poremizing Fresh Ampoule",
+    "presupuesto": "Gama Media ($$)",
+    "tipo_piel": [
+      "Grasa",
+      "Mixta"
+    ],
+    "problema": "Poros",
+    "descripcion": "Sérum con sal rosa del Himalaya y péptidos para minimizar la apariencia de poros dilatados.",
+    "frecuencia": "Diario (Mañana y Noche)",
+    "certificacion": "Cruelty-Free & Dermatologically Tested"
+  },
+  {
+    "_id": "prod_020",
+    "producto": "AXIS-Y Dark Spot Correcting Glow Serum",
+    "presupuesto": "Gama Media ($$)",
+    "tipo_piel": [
+      "Grasa",
+      "Mixta",
+      "Seca"
+    ],
+    "problema": "Arrugas",
+    "descripcion": "Sérum con 5% Niacinamida y Escualano vegetal para unificar el tono cutáneo.",
+    "frecuencia": "Diario (Mañana y Noche)",
+    "certificacion": "Cruelty-Free & Certified Vegan"
+  },
+  {
+    "_id": "prod_021",
+    "producto": "Sulwhasoo First Care Activating Serum VI",
+    "presupuesto": "Alta Gama ($$$)",
+    "tipo_piel": [
+      "Seca",
+      "Mixta"
+    ],
+    "problema": "Arrugas",
+    "descripcion": "Sérum insignia de lujo impulsado por Ginseng fermentado para renovar la firmeza cutánea.",
+    "frecuencia": "Diario (Primer paso tras la limpieza)",
+    "certificacion": "Cruelty-Free & Clinical Derm Approved"
+  },
+  {
+    "_id": "prod_022",
+    "producto": "Sulwhasoo Concentrated Ginseng Renewing Cream Classic",
+    "presupuesto": "Alta Gama ($$$)",
+    "tipo_piel": [
+      "Seca",
+      "Mixta"
+    ],
+    "problema": "Arrugas",
+    "descripcion": "Crema antiedad rica en Ginsenomics™ concentrado para restaurar la densidad de la piel.",
+    "frecuencia": "Diario (Noche)",
+    "certificacion": "Cruelty-Free & Clinical Derm Approved"
+  },
+  {
+    "_id": "prod_023",
+    "producto": "Then I Met You Living Cleansing Balm",
+    "presupuesto": "Alta Gama ($$$)",
+    "tipo_piel": [
+      "Grasa",
+      "Mixta",
+      "Seca"
+    ],
+    "problema": "Poros",
+    "descripcion": "Bálsamo limpiador con aceite de espino amarillo para disolver grasa e impurezas profundas.",
+    "frecuencia": "Diario (Noche - Primer Limpiador)",
+    "certificacion": "Cruelty-Free & Dermatologist Tested"
+  },
+  {
+    "_id": "prod_024",
+    "producto": "Amorepacific Vintage Single Extract Essence",
+    "presupuesto": "Alta Gama ($$$)",
+    "tipo_piel": [
+      "Seca",
+      "Mixta"
+    ],
+    "problema": "Arrugas",
+    "descripcion": "Esencia antioxidante a base de té verde de Jeju fermentado naturalmente durante 100 días.",
+    "frecuencia": "Diario (Mañana y Noche)",
+    "certificacion": "Cruelty-Free & Dermatologist Tested"
+  },
+  {
+    "_id": "prod_025",
+    "producto": "Dr. Jart+ Ceramidin Skin-Barrier Serum Toner",
+    "presupuesto": "Alta Gama ($$$)",
+    "tipo_piel": [
+      "Seca",
+      "Mixta"
+    ],
+    "problema": "Enrojecimiento",
+    "descripcion": "Sérum-tónico rico en 5 ceramidas esenciales y pantenol para reconstruir barreras dañadas.",
+    "frecuencia": "Diario (Mañana y Noche)",
+    "certificacion": "Cruelty-Free & Dermatologically Tested"
+  },
+  {
+    "_id": "prod_026",
+    "producto": "Laneige Cream Skin Cerapeptide Refiner",
+    "presupuesto": "Alta Gama ($$$)",
+    "tipo_piel": [
+      "Seca",
+      "Mixta"
+    ],
+    "problema": "Enrojecimiento",
+    "descripcion": "Híbrido de tónico y crema formulado con péptidos y ceramidas para nutrición profunda.",
+    "frecuencia": "Diario (Mañana y Noche)",
+    "certificacion": "Cruelty-Free & Hypoallergenic Approved"
+  },
+  {
+    "_id": "prod_027",
+    "producto": "Hera Youth Radiance Cell Essence",
+    "presupuesto": "Alta Gama ($$$)",
+    "tipo_piel": [
+      "Grasa",
+      "Mixta",
+      "Seca"
+    ],
+    "problema": "Arrugas",
+    "descripcion": "Esencia celular biológica diseñada para prevenir signos prematuros de envejecimiento.",
+    "frecuencia": "Diario (Mañana y Noche)",
+    "certificacion": "Cruelty-Free & Dermatologist Tested"
+  },
+  {
+    "_id": "prod_028",
+    "producto": "O HUI Age Recovery Skin Softener",
+    "presupuesto": "Alta Gama ($$$)",
+    "tipo_piel": [
+      "Seca",
+      "Mixta"
+    ],
+    "problema": "Arrugas",
+    "descripcion": "Tónico antiedad con Baby Collagen™ para reponer la pérdida de colágeno y elasticidad.",
+    "frecuencia": "Diario (Mañana y Noche)",
+    "certificacion": "Cruelty-Free & Clinical Tested"
+  },
+  {
+    "_id": "prod_029",
+    "producto": "IOPE Bio Conditioning Essence",
+    "presupuesto": "Alta Gama ($$$)",
+    "tipo_piel": [
+      "Grasa",
+      "Mixta"
+    ],
+    "problema": "Poros",
+    "descripcion": "Esencia biotecnológica con Bio-redox™ para refinar la textura y controlar los poros dilatados.",
+    "frecuencia": "Diario (Mañana y Noche)",
+    "certificacion": "Cruelty-Free & Dermatologically Tested"
+  },
+  {
+    "_id": "prod_030",
+    "producto": "Donginbi 1899 Single Essence",
+    "presupuesto": "Alta Gama ($$$)",
+    "tipo_piel": [
+      "Seca",
+      "Mixta"
+    ],
+    "problema": "Arrugas",
+    "descripcion": "Esencia con 100% extracto de Ginseng Rojo para una regeneración celular intensiva.",
+    "frecuencia": "Diario (Mañana y Noche)",
+    "certificacion": "Cruelty-Free & Dermatologically Tested"
+  }
+]

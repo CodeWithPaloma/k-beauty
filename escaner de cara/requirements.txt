@@ -1,0 +1,7 @@
+streamlit
+opencv-python-headless>=4.9,<5
+numpy
+boto3
+reportlab
+google-genai
+openai
